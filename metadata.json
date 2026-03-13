@@ -1,0 +1,5 @@
+{
+  "name": "AgriResolve",
+  "description": "A bilingual (English/Tamil) platform for farmers to report agricultural problems and receive expert solutions from admins.",
+  "requestFramePermissions": []
+}
